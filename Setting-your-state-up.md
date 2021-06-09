@@ -15,6 +15,8 @@ Once you are online, head to your claim via the help of the [dynmap](http://euro
 
 Note that you will need to have your nation already registered on the discord. 
 
+Now you can customize your state by doing /state edit and hitting tab to see your options.
+
 Show them where your first settlement is, where its center will be, and then they will create a state and a town, which will be your first town, so take good care of it :).
 
 That's it! Now you can start your journey to world conquest or smh idk
