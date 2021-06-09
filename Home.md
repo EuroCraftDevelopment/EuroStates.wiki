@@ -4,6 +4,7 @@ Note: This is not a wiki for the lore, the community wiki can be found [here](ht
 
 
 ## Tutorials
+
 ### EuroStates Usage Tutorial
 * [Setting your state up](https://github.com/EuroCraftDevelopment/EuroStates/wiki/Setting-your-state-up)
 * Customizing your state
@@ -17,6 +18,7 @@ Note: This is not a wiki for the lore, the community wiki can be found [here](ht
 * Ship Types
 
 ### Cannons and Muskets Tutorial
+* [How to install the texture pack](https://github.com/EuroCraftDevelopment/EuroStates/wiki/TexturePack-Tutorial)
 * How to set up cannons
 * How to use Muskets
 * Different cannon and ammo types
