@@ -1,3 +1,22 @@
-# EuroStates Wiki
-by ColonelKai for EuroCraft Server
+# EuroCraft: Victorian Era Wiki
 
+Note: This is not a wiki for the lore, the community wiki can be found [here](https://eurocraft-victorian-era.fandom.com/wiki/Eurocraft:_Victorian_Era_Wiki#Important_articles).
+
+
+## Tutorials
+### EuroStates Usage Tutorial
+* Setting your state up
+* Customizing your state
+* Battle system
+* Technology system
+* Chat system
+
+### Ships Tutorial
+* Basic setup of a ship
+* Block list
+* Ship Types
+
+### Cannons and Muskets Tutorial
+* How to set up cannons
+* How to use Muskets
+* Different cannon and ammo types
