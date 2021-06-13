@@ -22,3 +22,6 @@ Note: This is not a wiki for the lore, the community wiki can be found [here](ht
 * How to set up cannons
 * How to use Muskets
 * Different cannon and ammo types
+
+### Other plugin guide/wikis
+* [Brewery Wiki](https://github.com/DieReicheErethons/Brewery/wiki)
