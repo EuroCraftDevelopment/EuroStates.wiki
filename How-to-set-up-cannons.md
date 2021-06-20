@@ -8,6 +8,8 @@ There are 2 cannon types, the 6.6-inch howitzer, and the 9-inch cannon. They are
 
 There are only 2 allowed ammunition types; The Cannonball and Buckshot. Cannonball comes when you research a 6.6-inch howitzer, and the buckshot has its own technology. The cannonball is a simple projectile that lands and makes a small explosion, and some fire. Buckshot fires a pellet of projectiles that does not have explosive power but will damage any entity with great strength. 
 
+Cannonballs are cobblestone and buckshot are gravel.
+
 BE AWARE: Buckshots are ALLOWED to be fired upon civilian areas with the intent of military purposes, and thus, it is recommended that you carry your entities (farm animals, pets) away from city centers or the underground in situations of wars.
 
 ## Building
