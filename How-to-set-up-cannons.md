@@ -18,9 +18,10 @@ Building is very simple.
 You put 3 "cannon blocks" next to each other (in 6.6 Inch, it's black wool, in 9 inch, it's iron blocks). You put a stone button on the each end, and a torch on top of what you consider to be the back block.
 
 Such as:
-                     | torch|
+
 Button | wool | wool | wool | button 
 
+With a torch on top of either of the wools that is not in the middle
 
 ## Loading
 Loading
