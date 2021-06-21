@@ -8,7 +8,7 @@ Min Size: 5 Blocks
 
 Max Size: 200 Blocks
 
-Speed: 20 bps
+Speed: 40 bps
 
 ## Brig (Medium Ship)
 Make some sturdy stone dock for these, or a big wooden one.
@@ -17,7 +17,7 @@ Min Size: 200
 
 Max Size: 450
 
-Speed: 40 bps
+Speed: 60 bps
 
 ## Galleon (Large Ship)
 
