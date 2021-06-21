@@ -13,9 +13,9 @@ Note: This is not a wiki for the lore, the community wiki can be found [here](ht
 * Chat system
 
 ### Ships Tutorial
-* Basic setup of a ship
+* [How to use Ships](https://github.com/EuroCraftDevelopment/EuroStates/wiki/How-to-Use-Ships)
 * Block list
-* Ship Types
+* [Ship Types](https://github.com/EuroCraftDevelopment/EuroStates/wiki/Ship-Types)
 
 ### Cannons and Muskets Tutorial
 * [How to install the texture pack](https://github.com/EuroCraftDevelopment/EuroStates/wiki/TexturePack-Tutorial)
