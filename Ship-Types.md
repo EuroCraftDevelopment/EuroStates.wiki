@@ -12,7 +12,7 @@ Speed: 20 bps
 
 Min Size: 200
 
-Max Size: 400
+Max Size: 450
 
 Speed: 40 bps
 
