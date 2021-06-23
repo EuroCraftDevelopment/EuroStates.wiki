@@ -20,7 +20,7 @@ Note: This is not a wiki for the lore, the community wiki can be found [here](ht
 ### Cannons and Muskets Tutorial
 * [How to install the texture pack](https://github.com/EuroCraftDevelopment/EuroStates/wiki/TexturePack-Tutorial)
 * [How to set up cannons](https://github.com/EuroCraftDevelopment/EuroStates/wiki/How-to-set-up-cannons)
-* How to use Muskets
+* [How to use Muskets](https://github.com/EuroCraftDevelopment/EuroStates/wiki/How-to-use-Muskets)
 * Different cannon and ammo types
 
 ### Other plugin guide/wikis
