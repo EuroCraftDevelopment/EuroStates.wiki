@@ -25,3 +25,4 @@ Note: This is not a wiki for the lore, the community wiki can be found [here](ht
 
 ### Other plugin guide/wikis
 * [Brewery Wiki](https://github.com/DieReicheErethons/Brewery/wiki)
+* [TradeChest](https://www.spigotmc.org/resources/tradeshop.32762/)
