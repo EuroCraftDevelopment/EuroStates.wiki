@@ -6,7 +6,7 @@ Note: This is not a wiki for the lore, the community wiki can be found [here](ht
 ## Tutorials
 
 ### EuroStates Usage Tutorial
-* [Setting your state up](https://github.com/EuroCraftDevelopment/EuroStates/wiki/Setting-your-state-up)
+* [Creating your very own Nation](https://github.com/EuroCraftDevelopment/EuroStates/wiki/Creating-your-very-own-Nation)
 * Customizing your state
 * Battle system
 * Technology system
