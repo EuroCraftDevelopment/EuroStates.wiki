@@ -8,7 +8,7 @@ Note: This is not a wiki for the lore, the community wiki can be found [here](ht
 ### EuroStates Usage Tutorial
 * [Creating your very own Nation](https://github.com/EuroCraftDevelopment/EuroStates/wiki/Creating-your-very-own-Nation)
 * [Battle system](https://github.com/EuroCraftDevelopment/EuroStates/wiki/Battle-System)
-* [Technology system](https://github.com/EuroCraftDevelopment/EuroStates/wiki/Technology-System)
+* [Custom Crafting Recipes](https://github.com/EuroCraftDevelopment/EuroStates/wiki/Crafting-Recipes-Hub)
 * [Chat system](https://github.com/EuroCraftDevelopment/EuroStates/wiki/Chat-System)
 
 ### Ships Tutorial
