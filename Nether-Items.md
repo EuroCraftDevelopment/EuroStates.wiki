@@ -3,3 +3,6 @@
 
 ## Nether Wart
 ![](https://i.imgur.com/xn9wgG2.png)
+
+## Dragon's Breath
+![](https://i.imgur.com/8j94jOE.png)
